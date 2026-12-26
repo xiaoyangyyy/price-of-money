@@ -1,0 +1,50 @@
+﻿dataset_id,file_key,csv_path,data_origin,observations,series,economies,aggregates,first_period,last_period,units,frequencies,modules
+bis_daily,bis_daily,01_核心数据/01_BIS_央行政策利率_日度__bis_daily.csv,original,640881,49,48,1,1945-01-01,2026-12-21,pct_pa,D,01
+bis_monthly,bis_monthly,01_核心数据/02_BIS_央行政策利率_月末__bis_monthly.csv,original,25156,49,48,1,1945-01,2026-11,pct_pa,M,01
+wdi_deposit,wdi_deposit,01_核心数据/03_世界银行_WDI_存款利率__wdi_deposit.csv,original,4986,152,152,0,1960,2025,pct_pa,A,02
+wdi_lending,wdi_lending,01_核心数据/04_世界银行_WDI_贷款利率__wdi_lending.csv,original,4803,148,148,0,1960,2025,pct_pa,A,03
+boe_bank_rate,boe_bank_rate,01_核心数据/05_英格兰银行_历次利率生效记录__boe_bank_rate.csv,original,440,1,1,0,1900-01-11,2026-11-05,pct_pa,E,01
+boc_cny_deposit,boc_cny_deposit,01_核心数据/06_中国银行_人民币活期与整存整取__boc_cny_deposit.csv,original,278,7,1,0,1996-05-01,2025-05-20,pct_pa,E,02
+bis_inflation,bis_inflation,02_扩展数据/BIS_月度消费者价格同比__bis_inflation.csv,original,47615,63,62,1,1914-01,2026-11,pct_yoy,M,12
+us_pmms,us_pmms,02_扩展数据/Freddie_Mac_美国周度住房抵押贷款调查__us_pmms.csv,original,5685,3,1,0,1971-04-02,2026-12-24,pct_pa,W,04
+nber_history,nber_history,02_扩展数据/NBER_经济史档案_贴现、商业信贷、债券与货币市场__nber_history.csv,original,16192,42,4,0,1900-01,1972-08,pct_pa,M Q,01 03 04 08 09 10
+oecd_sme,oecd_sme,02_扩展数据/OECD_中小企业及大型企业贷款利率__oecd_sme.csv,original,1429,89,46,0,2007,2025,pct_pa,A,07
+oecd_markets,oecd_markets,02_扩展数据/OECD_即期、短期与长期基准利率__oecd_markets.csv,original,64919,141,47,1,1953-04,2026-11,pct_pa,M,08 10
+wdi_real,wdi_real,02_扩展数据/世界银行_WDI_实际贷款利率（GDP_平减指数）__wdi_real.csv,original,4779,148,148,0,1961,2025,pct_real,A,12
+wdi_cpi,wdi_cpi,02_扩展数据/世界银行_WDI_消费价格同比__wdi_cpi.csv,original,9149,193,193,0,1960,2025,pct_yoy,A,12
+wb_ids,wb_ids,02_扩展数据/世界银行_新签公共及公共担保外债利率__wb_ids.csv,supplement,13945,355,120,0,1970,2025,pct_pa,A,03
+cn_loan_reference,cn_loan_reference,02_扩展数据/中国_贷款基础利率与改革后_LPR__cn_loan_reference.csv,original,1622,3,1,0,2013-10-28,2026-12-21,pct_pa,D E,03
+boc_cny_loans,boc_cny_loans,02_扩展数据/中国银行_人民币贷款历史利率表__boc_cny_loans.csv,original,162,7,1,0,1996-05-01,2015-10-24,pct_pa,E,03
+boc_housing_fund,boc_housing_fund,02_扩展数据/中国银行_住房公积金存贷款__boc_housing_fund.csv,original,46,4,1,0,2008-10-09,2015-10-24,pct_pa,E,02 04
+boc_other_deposit,boc_other_deposit,02_扩展数据/中国银行_其他人民币存款数值报价__boc_other_deposit.csv,original,233,10,1,0,1996-05-01,2025-05-20,pct_pa,E,02
+boc_fx_deposit,boc_fx_deposit,02_扩展数据/中国银行_外币存款挂牌利率__boc_fx_deposit.csv,original,1323,63,1,0,2004-12-17,2022-06-29,pct_pa,E,02
+abc_deposit,abc_deposit,02_扩展数据/农业银行_人民币存款挂牌表__abc_deposit.csv,original,13,13,1,0,2025-05-20,2025-05-20,pct_pa,E,02
+ca_posted,ca_posted,02_扩展数据/加拿大_主要银行周度挂牌利率__ca_posted.csv,original,25613,10,1,0,1967-04-05,2026-12-23,pct_pa,W,02 03 04
+ca_loans,ca_loans,02_扩展数据/加拿大_新发放及存量贷款月度利率__ca_loans.csv,original,7248,51,1,0,2013-01,2026-10,pct_pa,M,03 04 05 06
+sbi_lending,sbi_lending,02_扩展数据/印度国家银行_BPLR、Base_Rate_和分期限_MCLR__sbi_lending.csv,original,1050,9,1,0,1991-04-01,2026-11-15,pct_pa,E,03
+sbi_deposit,sbi_deposit,02_扩展数据/印度国家银行_定期存款历史及现行表__sbi_deposit.csv,original,611,68,1,0,1999-03-05,2026-12-15,pct_pa,E,02
+co_save,co_save_2018-2022,02_扩展数据/哥伦比亚_分机构存款和货币市场日报_2018-2022__co_save.csv,original,843774,1529,1,0,2018-01-31,2022-12-30,pct_pa,D,02 10
+co_save,co_save_2023-2026,02_扩展数据/哥伦比亚_分机构存款和货币市场日报_2023-2026__co_save.csv,original,692481,1361,1,0,2023-01-02,2026-12-23,pct_pa,D,02 10
+co_week,co_week,02_扩展数据/哥伦比亚_机构分产品放款及存款周报__co_week.csv,original,731920,1998,1,0,2002-05-03,2022-06-24,pct_pa,W,02 03 04 05 06 11
+imf_ifs_ir,imf_ifs_ir,02_扩展数据/国际货币基金组织_IFS存档补缺_年度与月度利率__imf_ifs_ir.csv,supplement,28232,160,31,0,1950,2025-06,pct_pa,A M,01 02 03 08 10
+imf_ifs_cpi,imf_ifs_cpi,02_扩展数据/国际货币基金组织_IFS存档补缺_配对所用CPI同比__imf_ifs_cpi.csv,supplement,12307,82,82,0,1968-01,2014-12,pct_yoy,A M,12
+imf_mfs_ir,imf_mfs_ir,02_扩展数据/国际货币基金组织_年度与月度利率__imf_mfs_ir.csv,supplement,398395,1946,168,0,1950,2026-11,pct_pa,A M,01 02 03 04 06 08 09 10
+imf_cpi,imf_cpi,02_扩展数据/国际货币基金组织_配对所用补充CPI同比__imf_cpi.csv,supplement,20218,110,107,0,1982-01,2026-11,pct_yoy,A M,12
+icbc_deposit,icbc_deposit,02_扩展数据/工商银行_人民币存款利率__icbc_deposit.csv,original,312,13,1,0,2008-10-09,2025-05-20,pct_pa,E,02
+br_sgs,br_sgs,02_扩展数据/巴西央行_小额信贷和小微企业融资__br_sgs.csv,original,7805,189,1,0,2011-03,2026-10,pct_pa,M Q,07 11
+ccb_deposit,ccb_deposit,02_扩展数据/建设银行_人民币存款挂牌利率__ccb_deposit.csv,original,503,32,1,0,1955-10-01,2025-05-20,pct_pa,E,02
+cmb_deposit,cmb_deposit,02_扩展数据/招商银行_个人及单位本外币存款__cmb_deposit.csv,original,161,161,1,0,2022-07-11,2025-05-20,pct_pa,E,02
+cmb_loan,cmb_loan,02_扩展数据/招商银行_人民币贷款参考表__cmb_loan.csv,original,5,5,1,0,2015-10-24,2015-10-24,pct_pa,E,03
+jp_boj,jp_boj,02_扩展数据/日本央行_贴现、存贷款与货币市场利率__jp_boj.csv,original,211409,342,1,0,1900-01,2026-12-23,pct_pa,D M W,01 02 03 09 10
+jp_jgb,jp_jgb,02_扩展数据/日本财务省_国债固定期限收益率__jp_jgb.csv,original,164722,15,1,0,1974-09-24,2026-12-24,pct_pa,D,08
+ecb_mir,ecb_mir,02_扩展数据/欧洲央行_存款、房贷、消费、信用卡与企业信贷__ecb_mir.csv,original,231961,1088,27,1,1994-03,2026-10,pct_pa,M,02 03 04 05 06
+ecb_estr,ecb_estr,02_扩展数据/欧洲央行_欧元短期利率_€STR__ecb_estr.csv,original,1853,1,0,1,2019-10-01,2026-12-23,pct_pa,D,10
+ecb_convergence,ecb_convergence,02_扩展数据/欧洲央行_趋同标准长期政府债券利率__ecb_convergence.csv,original,10865,30,28,1,1983-05,2026-11,pct_pa,M,08
+wz_private,wz_private,02_扩展数据/温州指数_民间融资、社会直接借贷、小贷与典当__wz_private.csv,original,1324,16,1,0,2013-01,2026-11,pct_pa,M,11
+au_products_rates,au_products_rates,02_扩展数据/澳大利亚三行产品利率快照__au_products_rates.csv,original,1720,1720,1,0,2026-12-26,2026-12-26,pct_pa,S,02 03 04 05 06
+us_hqm,us_hqm,02_扩展数据/美国财政部_高质量企业债即期收益率曲线月均值__us_hqm.csv,original,103000,200,1,0,1984-01,2026-11,pct_pa,M,09
+fed_g19,fed_g19,02_扩展数据/美联储_G.19_信用卡、个人贷款与汽车贷款__fed_g19.csv,original,1371,8,1,0,1971-06,2026-09,pct_pa,M,05 06
+fed_h15,fed_h15,02_扩展数据/美联储_H.15_美国日度市场利率__fed_h15.csv,original,312404,29,1,0,1954-01-04,2026-12-22,pct_pa,D,01 03 08 09 10
+uk_quoted,uk_quoted,02_扩展数据/英格兰银行_家庭信用卡、房贷与个人贷款报价__uk_quoted.csv,original,1439,4,1,0,1995-01,2026-11,pct_pa,M,04 05 06
+uk_history,uk_history,02_扩展数据/英格兰银行研究档案_存款、借款和债市__uk_history.csv,original,11435,30,1,0,1900-01,2017-03,pct_pa,M,02 03 04 05 06 08 09 10
+ae_eibor,ae_eibor,02_扩展数据/阿联酋央行_银行间拆借利率月均值__ae_eibor.csv,supplement,1243,7,1,0,2009-10,2026-11,pct_pa,M,10

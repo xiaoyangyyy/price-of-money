@@ -1,0 +1,16 @@
+﻿period,formula,base_pct,source_id,source_locator,source_url
+2026-10-15,8.15+CRP+BSP,8.15,sbi_eblr.html,table[1]/tr[2]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2025-12-15,7.90+CRP+BSP,7.9,sbi_eblr.html,table[1]/tr[3]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2025-06-15,8.15+CRP+BSP,8.15,sbi_eblr.html,table[1]/tr[4]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2025-04-15,8.65+CRP+BSP,8.65,sbi_eblr.html,table[1]/tr[5]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2025-02-15,8.90+CRP+BSP,8.9,sbi_eblr.html,table[1]/tr[6]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2023-02-15,9.15+CRP+BSP,9.15,sbi_eblr.html,table[1]/tr[7]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2022-12-15,8.90+CRP+BSP,8.9,sbi_eblr.html,table[1]/tr[8]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2022-10-01,8.55+CRP+BSP,8.55,sbi_eblr.html,table[1]/tr[9]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2022-08-15,8.05+CRP+BSP,8.05,sbi_eblr.html,table[1]/tr[10]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2022-06-15,7.55+CRP,7.55,sbi_eblr.html,table[1]/tr[11]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2022-06-01,7.05+CRP,7.05,sbi_eblr.html,table[1]/tr[12]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2020-07-01,6.65 + CRP,6.65,sbi_eblr.html,table[1]/tr[13]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2020-04-01,7.05 + CRP,7.05,sbi_eblr.html,table[1]/tr[14]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2020-01-01,7.80 + CRP,7.8,sbi_eblr.html,table[1]/tr[15]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
+2019-10-01,8.05 + CRP,8.05,sbi_eblr.html,table[1]/tr[16]/cell[2],https://sbi.bank.in/web/interest-rates/eblr-historical-data
